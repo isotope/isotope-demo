@@ -3,12 +3,26 @@
     "type": "contao-theme",
     "description": "Demo Version of Isotope eCommerce",
     "homepage": "https://www.isotopeecommerce.org/",
-    "keywords":["contao", "isotope"],
+    "keywords": ["contao", "isotope", "ecommerce", "shop", "webshop"],
     "license": "LGPL-3.0-or-later",
-    "authors":[
+    "authors": [
         {
-            "name": "Isotope Workgroup",
-            "homepage": "https://www.isotopeecommerce.org/"
+            "name": "terminal42 gmbh",
+            "homepage": "https://www.terminal42.ch"
+        }
+    ],
+    "funding": [
+        {
+            "type": "other",
+            "url": "https://circle.isotopeecommerce.org"
+        },
+        {
+            "type": "github",
+            "url": "https://github.com/terminal42"
+        },
+        {
+            "type": "other",
+            "url": "https://ko-fi.com/terminal42"
         }
     ],
     "support": {
@@ -39,7 +53,5 @@
             "contao-community-alliance/composer-plugin": true,
             "contao/manager-plugin": true
         }
-    },
-    "minimum-stability": "RC",
-    "prefer-stable": true
+    }
 }
